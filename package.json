@@ -1,0 +1,9 @@
+{
+  "name": "crunchera-demo",
+  "version": "1.0.0",
+  "private": true,
+  "main": "boot.js",
+  "scripts": { "start": "node boot.js" },
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "express": "^5.3.0", "multer": "^2.5.0", "pg": "^8.23.1" }
+}
